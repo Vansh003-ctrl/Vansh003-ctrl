@@ -3,10 +3,10 @@ Welcome to my GitHub, I'm a Full Stack Developer. Also I do an Internship as a F
 University through Distance Mode.
 
 # 💫 About Me:
-I am a final-year full-stack developer with a strong interest in frontend development 👨‍💻 <br/><br/>
-I enjoy building modern, responsive web applications using React.js, JavaScript, and Tailwind CSS 🎨 <br/><br/>
-I have experience working across both frontend and backend, which helps me build well-structured applications 🧩 <br/><br/>
-I like turning ideas into real-world projects with a focus on clean UI and smooth user experience 🚀 <br/><br/>
+I am a final-year full-stack developer with a strong interest in frontend development 👨‍💻 <br/>
+I enjoy building modern, responsive web applications using React.js, JavaScript, and Tailwind CSS 🎨 <br/>
+I have experience working across both frontend and backend, which helps me build well-structured applications 🧩 <br/>
+I like turning ideas into real-world projects with a focus on clean UI and smooth user experience 🚀 <br/>
 I am always eager to learn new technologies and improve my skills as a developer 📚 
 
 
@@ -14,10 +14,10 @@ I am always eager to learn new technologies and improve my skills as a developer
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vansh-parihar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pariharvansh767@gmail.com) 
 
 🛠️ Tech Stack
-Frontend: React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Redux Toolkit 🎨
-Backend: Node.js, Express.js 🌐
-Database: MongoDB 🗄️
-Tools & Platforms: Git, GitHub, Vercel, Render ⚙️
+Frontend: React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Redux Toolkit 🎨 <br/><br/>
+Backend: Node.js, Express.js 🌐 <br/><br/>
+Database: MongoDB 🗄️ <br/><br/>
+Tools & Platforms: Git, GitHub, Vercel, Render ⚙️ <br/><br/>
 Other Skills: REST APIs, CRUD Operations, Responsive Design, Basic Authentication 🔐
 
 # 📊 GitHub Stats:
