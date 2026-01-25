@@ -3,10 +3,10 @@ Welcome to my GitHub, I'm a Full Stack Developer. Also I do an Internship as a F
 University through Distance Mode.
 
 # 💫 About Me:
-I am a final-year full-stack developer with a strong interest in frontend development 👨‍💻
-I enjoy building modern, responsive web applications using React.js, JavaScript, and Tailwind CSS 🎨
-I have experience working across both frontend and backend, which helps me build well-structured applications 🧩
-I like turning ideas into real-world projects with a focus on clean UI and smooth user experience 🚀
+I am a final-year full-stack developer with a strong interest in frontend development 👨‍💻 <br/><br/>
+I enjoy building modern, responsive web applications using React.js, JavaScript, and Tailwind CSS 🎨 <br/><br/>
+I have experience working across both frontend and backend, which helps me build well-structured applications 🧩 <br/><br/>
+I like turning ideas into real-world projects with a focus on clean UI and smooth user experience 🚀 <br/><br/>
 I am always eager to learn new technologies and improve my skills as a developer 📚 
 
 
