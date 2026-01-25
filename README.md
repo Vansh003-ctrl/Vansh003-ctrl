@@ -13,7 +13,7 @@ University through Distance Mode.
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vansh-parihar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pariharvansh767@gmail.com) 
 
-## 🛠️ Tech Stack: <br/><br/>
+## 🛠️ Tech Stack: <br/>
 Frontend: React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Redux Toolkit 🎨 <br/><br/>
 Backend: Node.js, Express.js 🌐 <br/><br/>
 Database: MongoDB 🗄️ <br/><br/>
