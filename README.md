@@ -1,5 +1,5 @@
-# 💫 About Me:
-I'm currently working at Graphura India Private Limited <br>I'm a Frontend developer intern<br>Studied At Lovely Professional University<br><br><br>
+# 💫 About Me: HI 👋, I am Vansh Parihar
+Welcome to my GitHub, I'm currently working at Graphura India Private Limited <br>I'm a Frontend developer intern<br>Studied At Lovely Professional University<br><br><br>
 
 
 ## 🌐 Socials:
