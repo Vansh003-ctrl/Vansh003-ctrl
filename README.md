@@ -1,12 +1,25 @@
-# 💫 About Me: HI 👋, I am Vansh Parihar
-Welcome to my GitHub, I'm currently working at Graphura India Private Limited <br>I'm a Frontend developer intern<br>Studied At Lovely Professional University<br><br><br>
+HI 👋, I am Vansh Parihar
+Welcome to my GitHub, I'm a Full Stack Developer. Also I do an Internship as a Frontend Developer at Graphura India Private Limited. Currently I'm pursuing a degree in Information Technology at Lovely Professional 
+University through Distance Mode.
+
+# 💫 About Me:
+I am a final-year full-stack developer with a strong interest in frontend development 👨‍💻
+I enjoy building modern, responsive web applications using React.js, JavaScript, and Tailwind CSS 🎨
+I have experience working across both frontend and backend, which helps me build well-structured applications 🧩
+I like turning ideas into real-world projects with a focus on clean UI and smooth user experience 🚀
+I am always eager to learn new technologies and improve my skills as a developer 📚 
 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vansh-parihar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pariharvansh767@gmail.com) 
 
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+🛠️ Tech Stack
+Frontend: React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Redux Toolkit 🎨
+Backend: Node.js, Express.js 🌐
+Database: MongoDB 🗄️
+Tools & Platforms: Git, GitHub, Vercel, Render ⚙️
+Other Skills: REST APIs, CRUD Operations, Responsive Design, Basic Authentication 🔐
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Vansh003-ctrl&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Vansh003-ctrl&theme=dark&hide_border=false)<br/>
